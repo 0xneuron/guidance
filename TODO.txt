@@ -1,0 +1,29 @@
+guidance/ (Root)
+├── backend/                # Dony's Go Space
+│   ├── cmd/api/            # The Entry Point
+│   │   └── main.go         # Boots the server and links everything
+│   ├── internal/           # Core Logic (The Private Parts)
+│   │   ├── tutor/          # Everything about Gemini & "Unmolding"
+│   │   │   ├── ai.go       # Gemini API calls & System Prompt logic
+│   │   │   ├── modes.go    # ADHD, Dyslexia, Sensory switching logic
+│   │   │   └── service.go  # Business logic (The "Brain")
+│   │   ├── data/           # The Memory
+│   │   │   └── oracle.go   # Oracle 23ai / Vector logic
+│   │   └── server/         # The Door
+│   │       └── routes.go   # API Endpoints (e.g., /api/chat)
+│   ├── go.mod
+│   └── .env
+├── frontend/               # Felix's Next.js Space
+│   ├── src/
+│   │   ├── app/            # Routing (Next.js App Router)
+│   │   │   ├── chat/       # Main chat UI page
+│   │   │   └── layout.tsx  # Global Navbar/Sidebars
+│   │   ├── features/       # Independent Feature Modules
+│   │   │   ├── chat-window/ # Components, hooks, and state for the tutor
+│   │   │   ├── avatar/     # The dynamic AI character
+│   │   │   └── accessibility/ # The "Species" (Modes) logic & themes
+│   │   └── lib/            # Generic utils (API client, constants)
+│   ├── tailwind.config.ts  # Theme definitions (ADHD colors, etc.)
+│   └── package.json
+├── Makefile                # Automation (One command to start both!)
+└── README.md               # Your Pitch
